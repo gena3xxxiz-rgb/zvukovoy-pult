@@ -1,0 +1,23 @@
+[package]
+name = "audio-priority"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.33.3", default-features = false, features = ["default_fonts", "wgpu", "x11", "wayland"] }
+winit = { version = "0.30.13", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+wgpu = { version = "27.0.1", default-features = false, features = ["metal"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+wgpu = { version = "27.0.1", default-features = false, features = ["dx12"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+wgpu = { version = "27.0.1", default-features = false, features = ["vulkan", "gles"] }
+
+[profile.dev]
+debug = 0
