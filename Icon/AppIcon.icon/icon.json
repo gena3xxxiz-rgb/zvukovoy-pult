@@ -1,0 +1,14 @@
+{
+  "fill": {
+    "automatic-gradient": "srgb:0.12000,0.25000,0.56000,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        { "glass": true, "image-name": "AudioEmblem.png", "name": "Speaker and microphone" }
+      ],
+      "shadow": { "kind": "neutral", "opacity": 0.35 }
+    }
+  ],
+  "supported-platforms": { "squares": [ "macOS" ] }
+}
